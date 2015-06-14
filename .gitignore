@@ -16,3 +16,5 @@ app/config/parameters.yml
 nbproject
 
 *~
+config.bat
+node_modules
